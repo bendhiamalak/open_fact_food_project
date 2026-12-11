@@ -1,0 +1,19 @@
+règle,description,avant,après,retirés
+Départ,lignes chargées,429493,429493,0
+R7,normalisation (lignes sans code-barres retirées),429493,429493,0
+R1,dédoublonnage sur code,429493,360823,68670
+R2,nom de produit renseigné,360823,352921,7902
+R3,flag sold_in_france (aucune suppression),352921,352921,0
+R4,"Nutri-Score A–E, ou artisanal, ou bébé",352921,285608,67313
+R14,valeurs déduites complétées (aucune suppression),285608,285608,0
+R5,valeurs nutritionnelles possibles,285608,284839,769
+R6,flag allergen_status (aucune suppression),284839,284839,0
+R9,flags contains_alcohol / alcohol_traces (aucune suppression),284839,284839,0
+R10,flags vegan_status / vegetarian_status (aucune suppression),284839,284839,0
+R11,flag format_vrac (aucune suppression),284839,284839,0
+R12,flag product_group (aucune suppression),284839,284839,0
+R13,flag nutrition_suspect (aucune suppression),284839,284839,0
+R15,stratégie valeurs manquantes (aucune suppression),284839,284839,0
+R16,17 colonnes supprimées (aucun produit retiré),284839,284839,0
+R17,arrondis et bornes (aucune suppression),284839,284839,0
+R18,texte nettoyé (aucune suppression),284839,284839,0
