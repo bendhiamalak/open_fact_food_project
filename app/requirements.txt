@@ -1,0 +1,7 @@
+streamlit>=1.40,<2
+pandas>=2.2,<3
+numpy>=2.0,<3
+fpdf2>=2.8,<3
+openai>=1.0,<3          # assistant IA (Groq, Mistral ou OpenAI, via l'API compatible OpenAI)
+python-dotenv>=1.0,<2   # lit la clé dans app/.env
+pytest>=8,<10
