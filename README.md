@@ -7,7 +7,8 @@ Airbnb hosts usually put together the same welcome basket for every guest, regar
 - **Safe**: allergies and dietary needs respected, for the whole group or just one person
 - With a **printable shopping list**, a **welcome card** in the guests' language, and an **AI assistant** that fills in the booking from a single sentence and adjusts the basket on demand
 
-app's web site [welcomebox.streamlit.app] (https://welcomebox.streamlit.app/).
+**The app’s website:** [welcomebox.streamlit.app](https://welcomebox.streamlit.app/)
+
 Data sourced from [Open Food Facts](https://world.openfoodfacts.org/).
 
 *Contains data from Open Food Facts, available under the Open Database License (ODbL).*
