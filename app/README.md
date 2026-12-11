@@ -43,6 +43,16 @@ panier ; le résumé « Ce qui change » sous sa réponse est calculé par l'app
 Sans clé ou sans réseau, l'assistant passe automatiquement en **mode simple** (mots-clés), et le badge du panneau
 l'indique. Les tests n'appellent jamais le modèle : ils utilisent un faux client.
 
+## Déployer sur Streamlit Community Cloud
+
+1. Sur https://share.streamlit.io, se connecter avec GitHub, puis **Create app → Deploy a public app from GitHub**.
+2. Dépôt `bendhiamalak/open_fact_food_project`, branche `main`, fichier principal **`app/streamlit_app.py`**.
+3. **Advanced settings** : Python **3.12** ; dans **Secrets**, coller (format TOML, avec les guillemets) :
+   `GROQ_API_KEY = "votre-clé"`
+4. **Deploy**. Les dépendances viennent de `app/requirements.txt`, les polices des PDF de `app/packages.txt`.
+
+Chaque `git push` sur `main` redéploie l'appli. Sans secret, l'assistant fonctionne en mode simple.
+
 ## Pour l'équipe
 
 ```powershell

@@ -43,12 +43,27 @@ def _load_env() -> None:
             load_dotenv(path, override=False)
 
 
+def _secret(name: str) -> str | None:
+    """Clé lue dans les variables d'environnement (app/.env en local), sinon dans les « Secrets » de Streamlit
+    (Streamlit Community Cloud)."""
+    if os.getenv(name):
+        return os.environ[name]
+    try:
+        import streamlit as st
+
+        value = st.secrets.get(name)
+    except Exception:                                 # pas de fichier de secrets : cas normal en local
+        return None
+    return str(value) if value else None
+
+
 def provider() -> tuple[str, str | None, str, str] | None:
     """(clé, base_url, modèle, libellé) du premier fournisseur configuré, ou None."""
     _load_env()
     for env, base_url, model, label in PROVIDERS:
-        if os.getenv(env):
-            return os.environ[env], base_url, model, label
+        key = _secret(env)
+        if key:
+            return key, base_url, model, label
     return None
 
 
